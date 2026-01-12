@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "attack-simulation-claude",
+  "version": "1.0.0",
+  "description": "Claude Code plugins for adversary simulation and red teaming tools",
+  "owner": {
+    "name": "Godlove Penn",
+    "email": "godlovepenn@pm.me"
+  },
+  "plugins": [
+    {
+      "name": "ttpforge",
+      "description": "TTPForge TTP creation, validation, and management for adversary simulation",
+      "source": "./plugins/ttpforge",
+      "category": "security",
+      "tags": ["ttpforge", "red-team", "adversary-simulation", "attack"]
+    },
+    {
+      "name": "atomic-red-team",
+      "description": "Atomic Red Team test execution and management",
+      "source": "./plugins/atomic-red-team",
+      "category": "security",
+      "tags": ["atomic", "red-team", "mitre", "attack"]
+    }
+  ]
+}

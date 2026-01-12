@@ -1,0 +1,33 @@
+{
+  "name": "ttpforge",
+  "version": "0.1.0",
+  "description": "Automate TTPForge TTP creation, validation, and management for adversary simulation",
+  "author": {
+    "name": "Godlove Penn",
+    "email": "godlovepenn@pm.me"
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./hooks/validate-ttp.sh"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./hooks/execution-guard.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
